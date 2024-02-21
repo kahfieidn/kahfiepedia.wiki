@@ -1,3 +1,4 @@
+```
 on:
   push:
     branches: [ 'main' ]
@@ -62,3 +63,5 @@ jobs:
         username: ${{ secrets.FTP_USERNAME }}
         password: ${{ secrets.FTP_PASSWORD }}
         server-dir: /
+
+```
