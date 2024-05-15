@@ -54,6 +54,6 @@ jobs:
         protocol: ftps
 ```
 
-#Kalau Error : error: client is closed because read econnreset (data socket) plesk
+# Kalau Error : error: client is closed because read econnreset (data socket) plesk
 
 Buat file kosong .ftp-deploy-sync-state.json di direktori workflows
