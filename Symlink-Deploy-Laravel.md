@@ -1,7 +1,7 @@
 # Membuat Symlink / Create
 
 ```
-ln -s /home/informat/public_html/storage/app/public /home/informat/public_html/public/storage
+ln -s /home/user_cpanel/public_html/storage/app/public/ /home/user_cpanel/public_html/public/storage
 ```
 
 # Mengubah Symlink / Edit
