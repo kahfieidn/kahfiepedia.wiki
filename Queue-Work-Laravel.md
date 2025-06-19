@@ -1,0 +1,1 @@
+`/usr/bin/php -q /home/user_cpanel/public_html/artisan queue:work`
