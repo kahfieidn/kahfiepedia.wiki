@@ -27,7 +27,6 @@ aws s3 ls s3://jagoankodecloud --endpoint-url https://sin1.contabostorage.com --
 Hapus “folder” (prefix) :
 
 ```
-aws s3 rm s3://jagoankodecloud/ganetrepvblic_bcp_s3/nama_folder/nama_sub_folder/ \
-  --recursive \
-  --endpoint-url https://sin1.contabostorage.com --profile contabo
+aws s3 rm s3://jagoankodecloud/ganetrepvblic_bcp_s3/nama_folder/nama_sub_folder/ --recursive --endpoint-url https://sin1.contabostorage.com --profile contabo
 ```
+
