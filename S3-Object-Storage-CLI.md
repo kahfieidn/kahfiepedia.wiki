@@ -1,3 +1,17 @@
+Install AWS CLI di server 
+
+Cek Versi :
+
+```
+aws --version
+```
+
+Set credential pakai profile
+
+```
+aws configure --profile contabo
+```
+
 Tes list bucket:
 
 ```
