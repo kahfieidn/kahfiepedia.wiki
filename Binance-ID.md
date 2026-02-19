@@ -1,1 +1,1 @@
-[![alt](url)](https://i.imgur.com/ltcENLn.jpeg)
+![Binance](https://i.imgur.com/ltcENLn.jpeg)
