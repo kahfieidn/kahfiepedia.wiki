@@ -10,12 +10,22 @@ nano /etc/hosts
 copy isi /etc/network/interfaces.d/50-cloud-init ke /etc/network/interfaces
 
 ```
+nano /etc/network/interfaces.d/50-cloud-init
+```
+
+```
+nano /etc/network/interfaces
+```
+
+```
 nano /etc/cloud/cloud.cfg.d/99-custom-networking.cfg
 ```
 
-isi
+Tambahkan
 
+```
 network: {config: disabled}
+```
 
 save dan exit
 
@@ -30,9 +40,11 @@ reboot
 nano /etc/apt/sources.list
 ```
 
-isi
+Tambahkan
 
+```
 deb http://download.proxmox.com/debian/pve trixie pve-no-subscription
+```
 
 ```
 wget https://enterprise.proxmox.com/debian/proxmox-release-trixie.gpg -O /etc/apt/trusted.gpg.d/proxmox-release-trixie.gpg
@@ -48,3 +60,9 @@ reboot
 ```
 
 Akses Proxmox : https://ip_address:8006/
+
+Buka port 8006 proxmox
+
+```
+iptables -A INPUT -p tcp --dport 8006 -j ACCEPT
+```
