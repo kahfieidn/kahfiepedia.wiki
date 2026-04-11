@@ -2,9 +2,11 @@
 
 ### IP 1 (IP Utama / Proxmox)
 
+```
 IP Address : 102.20.30.40/23
 Subnet Mask : 255.255.255.254
 Gateway : 102.20.30.1
+```
 
 ### IP 2 (IP VM)
 
