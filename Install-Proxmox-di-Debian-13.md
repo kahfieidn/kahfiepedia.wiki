@@ -52,6 +52,8 @@ Tambahkan
 deb http://download.proxmox.com/debian/pve trixie pve-no-subscription
 ```
 
+save dan exit, lalu jalankan.
+
 ```
 wget https://enterprise.proxmox.com/debian/proxmox-release-trixie.gpg -O /etc/apt/trusted.gpg.d/proxmox-release-trixie.gpg
 ```
