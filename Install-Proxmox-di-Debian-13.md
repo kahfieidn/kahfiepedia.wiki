@@ -2,6 +2,9 @@
 
 ```
 nano /etc/hostname
+```
+
+```
 nano /etc/hosts
 ```
 
@@ -31,6 +34,9 @@ save dan exit
 
 ```
 rm -f /etc/network/interfaces.d/50-cloud-init
+```
+
+```
 reboot
 ```
 
@@ -48,6 +54,9 @@ deb http://download.proxmox.com/debian/pve trixie pve-no-subscription
 
 ```
 wget https://enterprise.proxmox.com/debian/proxmox-release-trixie.gpg -O /etc/apt/trusted.gpg.d/proxmox-release-trixie.gpg
+```
+
+```
 apt update
 ```
 
@@ -55,13 +64,19 @@ apt update
 
 ```
 apt install -y ifupdown2
+```
+
+```
 apt install -y proxmox-ve open-iscsi
+```
+
+```
 reboot
 ```
 
 Akses Proxmox : https://ip_address:8006/
 
-Buka port 8006 proxmox
+# Buka port 8006 proxmox
 
 ```
 iptables -A INPUT -p tcp --dport 8006 -j ACCEPT
