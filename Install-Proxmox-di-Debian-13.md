@@ -72,6 +72,59 @@ apt install -y ifupdown2
 apt install -y proxmox-ve open-iscsi
 ```
 
+# Setting Network
+```
+nano /etc/network/interfaces
+```
+
+```
+auto lo
+iface lo inet loopback
+
+auto enp1s0
+iface enp1s0 inet static
+    address 207.148.119.248/23
+    gateway 207.148.118.1
+    post-up echo 1 > /proc/sys/net/ipv4/conf/all/proxy_arp
+    post-up echo 1 > /proc/sys/net/ipv4/conf/enp1s0/proxy_arp
+    post-up echo 1 > /proc/sys/net/ipv4/ip_forward
+
+auto vmbr0
+iface vmbr0 inet static
+    address 207.148.119.248/23
+    bridge-ports none
+    bridge-stp off
+    bridge-fd 0
+
+    post-up echo 1 > /proc/sys/net/ipv4/conf/vmbr0/proxy_arp
+    up ip route add 45.32.108.62/32 dev vmbr0
+```
+
+```
+reboot
+```
+
+# Hapus Kernel Debian 13
+```
+uname -r
+```
+
+```
+dpkg --list | grep linux-image
+```
+
+```
+apt remove linux-image-amd64 'linux-image-6.12*'
+```
+
+```
+apt autoremove --purge -y
+```
+
+```
+update-grub
+```
+
 ```
 reboot
 ```
