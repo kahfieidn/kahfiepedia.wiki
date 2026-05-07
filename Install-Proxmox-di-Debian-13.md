@@ -136,3 +136,10 @@ Akses Proxmox : https://ip_address:8006/
 ```
 iptables -A INPUT -p tcp --dport 8006 -j ACCEPT
 ```
+
+# Firewall
+```
+iptables -P INPUT ACCEPT
+iptables -P FORWARD ACCEPT
+iptables -P OUTPUT ACCEPT
+```
