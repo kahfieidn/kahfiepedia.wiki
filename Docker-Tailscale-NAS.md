@@ -35,7 +35,7 @@ PasswordAuthentication yes
 ```
 ssh-keygen -A
 ls /etc/ssh/ssh_host_*
-/usr/sbin/sshd -p 5512
+/usr/sbin/sshd -p [PORT]
 ```
 
 
