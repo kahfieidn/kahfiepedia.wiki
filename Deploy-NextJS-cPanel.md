@@ -24,6 +24,19 @@ const nextConfig = {
 export default nextConfig
 ```
 
+# Case Kalau Gambar Tidak Muncul
+
+Unoptimize images jadi true di nextConfig
+
+```
+const nextConfig = {
+  output: 'standalone',
+  images: {
+    unoptimized: true,
+  },
+}
+```
+
 # Zip Proyek
 
 ```
